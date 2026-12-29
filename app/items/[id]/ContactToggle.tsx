@@ -12,13 +12,24 @@ export default function ContactToggle({ contact }: { contact: string }) {
     return (
       <button
         type="button"
-        className="button button-secondary"
+        className="button button-teal"
         onClick={() => setVisible(true)}
       >
-        Show contact
+        👁️ Show contact
       </button>
     );
   }
 
-  return <span>{contact}</span>;
+  return (
+    <>
+      <span className="contact-value">{contact}</span>
+      <button
+        type="button"
+        className="button button-secondary"
+        onClick={() => setVisible(false)}
+      >
+        Hide
+      </button>
+    </>
+  );
 }

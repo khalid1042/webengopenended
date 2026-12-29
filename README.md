@@ -64,7 +64,7 @@ unchanged: file database in `data/pgdata/`, generated migration, and
 
 | URL | What it does | File |
 | --- | --- | --- |
-| `/` | List page: all items as cards, newest first, Lost/Found badge | `app/page.tsx` |
+| `/` | List page: hero with live counts, All/Lost/Found filter chips (`?status=`), all items as cards, newest first, Lost/Found badge | `app/page.tsx` |
 | `/items/[id]` | Detail page: all fields; unknown/invalid id shows 404 | `app/items/[id]/page.tsx` |
 | `/items/new` | Add page: form handled by a Server Action with server validation | `app/items/new/page.tsx` + `app/items/new/actions.ts` |
 | `/api/items` | Extra feature: JSON API (see below) | `app/api/items/route.ts` |

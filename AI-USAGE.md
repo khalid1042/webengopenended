@@ -34,6 +34,13 @@ check / run / change myself, and what was rejected.
   `app` directory"; AI pushed the missing folders to my GitHub repo. The
   live site is a demo only (its data can reset); the lab submission is
   still the ZIP + report with the local file database.
+- A UI redesign (added later, at my request to make it attractive):
+  hand-written CSS in `app/globals.css` (CSS variables, system fonts,
+  no UI library or external assets), sticky header with logo, home hero
+  with live lost/found counts, All/Lost/Found filter chips using a
+  parameterised `?status=` query, category emoji icons
+  (`lib/category-icons.ts`), restyled cards/detail/form/404 pages.
+  No database, validation or API logic was changed.
 
 ## What I checked, and what I still must check / change myself
 
@@ -48,6 +55,9 @@ check / run / change myself, and what was rejected.
 - [ ] I opened the live Vercel demo link myself and checked the board,
       an item page and the API; I understand its data can reset and it
       is not the lab submission.
+- [ ] I checked the redesigned UI myself (hero counts, filter chips,
+      cards, detail and add pages) on desktop and phone width, and I
+      can explain the CSS variables and the `?status=` filter query.
 - [ ] I read through the code and can explain each file in the viva,
       especially: the CHECK constraints, server-side validation in the
       Server Action, `notFound()`, and the API status codes.

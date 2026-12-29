@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CATEGORIES } from "@/db/schema";
 import { createItem } from "./actions";
 
@@ -23,8 +24,12 @@ export default async function NewItemPage({
   const errorMessage = error ? ERROR_MESSAGES[error] : undefined;
 
   return (
-    <>
-      <h1>Add a lost or found item</h1>
+    <div className="form-wrap">
+      <Link className="back-link" href="/">
+        ← Back to the board
+      </Link>
+      <div className="form-card">
+      <h1>📋 Add a lost or found item</h1>
       <p className="lead">
         Fill in the details below. After saving, you will go straight to
         your item&apos;s page.
@@ -59,6 +64,7 @@ export default async function NewItemPage({
           <p className="hint">10 to 500 characters.</p>
         </div>
 
+        <div className="field-row">
         <div className="field">
           <label htmlFor="category">Category</label>
           <select id="category" name="category" defaultValue="">
@@ -78,6 +84,7 @@ export default async function NewItemPage({
             <option value="lost">I lost this item</option>
             <option value="found">I found this item</option>
           </select>
+        </div>
         </div>
 
         <div className="field">
@@ -105,10 +112,14 @@ export default async function NewItemPage({
           </p>
         </div>
 
-        <button className="button" type="submit">
-          Post item
-        </button>
+        <div className="form-actions">
+          <button className="button" type="submit">
+            📌 Post item
+          </button>
+          <Link href="/">Cancel</Link>
+        </div>
       </form>
-    </>
+      </div>
+    </div>
   );
 }
