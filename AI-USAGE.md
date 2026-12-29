@@ -26,6 +26,14 @@ check / run / change myself, and what was rejected.
   requirement-to-file map, API examples and the manual test checklist.
 - Testing by running the app: migration, seed, `npm run build`, and HTTP
   checks of the pages and API status codes.
+- A Vercel-only demo mode (added later, after a failed deployment):
+  `instrumentation.ts` plus the `VERCEL=1` in-memory branch in
+  `db/client.ts` and the shared sample rows in `lib/demo-seed.ts`. The
+  first GitHub upload was missing the `app/`, `db/`, `drizzle/` and
+  `scripts/` folders, so Vercel failed with "Couldn't find any `pages` or
+  `app` directory"; AI pushed the missing folders to my GitHub repo. The
+  live site is a demo only (its data can reset); the lab submission is
+  still the ZIP + report with the local file database.
 
 ## What I checked, and what I still must check / change myself
 
@@ -37,6 +45,9 @@ check / run / change myself, and what was rejected.
       new detail page).
 - [ ] I tested the API examples in the README (200 / 400 / 404).
 - [ ] I ran `npm run build` myself and confirmed it passes.
+- [ ] I opened the live Vercel demo link myself and checked the board,
+      an item page and the API; I understand its data can reset and it
+      is not the lab submission.
 - [ ] I read through the code and can explain each file in the viva,
       especially: the CHECK constraints, server-side validation in the
       Server Action, `notFound()`, and the API status codes.

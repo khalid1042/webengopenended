@@ -47,6 +47,19 @@ No environment variables or accounts are needed. The database files are
 created locally in `data/pgdata/` (excluded from the submitted zip; the
 migrate + seed steps above recreate them).
 
+## Live demo on Vercel (optional, demo only)
+
+The lab submission is the **ZIP + report**, run locally as above; Vercel
+is not required. A live demo link also exists so the board can be viewed
+in a browser without installing anything. Vercel has no permanent folder
+for the PGlite data files, so on Vercel only (`VERCEL=1`) the app uses an
+in-memory database: `db/client.ts` opens PGlite in memory and
+`instrumentation.ts` creates the same table and inserts the same 6 sample
+rows when a server instance starts. **Data added on the live site is not
+permanent** — it can reset when the instance restarts. Local behaviour is
+unchanged: file database in `data/pgdata/`, generated migration, and
+`npm run db:seed`.
+
 ## Pages
 
 | URL | What it does | File |
