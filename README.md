@@ -36,6 +36,19 @@ Important: only one program can open the PGlite database at a time.
 **Stop the dev server (Ctrl+C) before running `db:migrate` or `db:seed`
 again**, otherwise you will get a database lock error.
 
+To see the database rows in the terminal (stop the dev server first):
+
+```bash
+npm run db:show    # prints the items table, newest first
+```
+
+Or open Drizzle Studio, a visual database viewer, then open the
+address it prints (`https://local.drizzle.studio`):
+
+```bash
+npx drizzle-kit studio
+```
+
 Production check (must pass before submitting):
 
 ```bash
